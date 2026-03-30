@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Currency Converter</string>
+    <string name="amount_hint">Enter amount</string>
+    <string name="from_currency">From</string>
+    <string name="to_currency">To</string>
+    <string name="convert_button">Convert</string>
+    <string name="result_label">Result</string>
+    <string name="swap_currencies">Swap currencies</string>
+    <string name="error_invalid_amount">Please enter a valid amount</string>
+    <string-array name="currencies">
+        <item>USD</item>
+        <item>EUR</item>
+        <item>BAM</item>
+        <item>GBP</item>
+        <item>RSD</item>
+    </string-array>
+</resources>

@@ -7,6 +7,11 @@
     <string name="result_label">Result</string>
     <string name="swap_currencies">Swap currencies</string>
     <string name="error_invalid_amount">Please enter a valid amount</string>
+    <string name="loading_rates">Fetching live exchange rates…</string>
+    <string name="error_network_title">Couldn\'t load rates</string>
+    <string name="error_network_body">Check your internet connection and try again.</string>
+    <string name="retry_button">Retry</string>
+    <string name="rates_source">Rates sourced live · base: USD</string>
     <string-array name="currencies">
         <item>USD</item>
         <item>EUR</item>
